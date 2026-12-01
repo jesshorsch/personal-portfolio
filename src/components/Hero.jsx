@@ -29,7 +29,7 @@ function Hero() {
             </div>
 
             <div ref={container} className = " z-10  w-56 h-auto text-white">
-                <svg className = " vinyl w-24 h-24 ml-18" 
+                <svg className = " vinyl w-24 h-24 ml-18 text-[#E9967A] hover:text-[#FA8072] transition-colors duration-300" 
                 onMouseEnter={() => spin.current.play()}
                     onMouseLeave={() => spin.current.pause()}
                 

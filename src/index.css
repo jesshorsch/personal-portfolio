@@ -1,3 +1,9 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/inter";
+
+
 :root {
   --text: #6b6375;
   --text-h: #08060d;
@@ -19,7 +25,6 @@
   letter-spacing: 0.18px;
   color-scheme: light dark;
   color: var(--text);
-  background: var(--bg);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -115,6 +120,7 @@ body {
   background: black;
 }
 
+@layer base {
 h1,
 h2 {
   font-family: var(--heading);
@@ -140,6 +146,7 @@ h2 {
     font-size: 20px;
   }
 }
+}
 p {
   margin: 0;
 }
@@ -159,10 +166,6 @@ code {
   background: var(--code-bg);
 }
 
-@import "tailwindcss";
-@import "tw-animate-css";
-@import "shadcn/tailwind.css";
-@import "@fontsource-variable/inter";
 
 @custom-variant dark (&:is(.dark *));
 
