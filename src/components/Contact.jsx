@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 function Contact () {
     return (
         <div className = "min-h-screen relative text-white">
-            <div className = "flex flex-col gap-8 mt-15">
+            <div className = "flex flex-col gap-50 mt-15">
                 <h1 className = "flex ml-10 mt-20">
                     Contact
                 </h1>

@@ -25,7 +25,7 @@ function Hero() {
         <div className = "flex flex-col self-stretch gap-15">
             <div>
                 <h1 >Hi, I'm Jess.</h1>
-                <h2>I'm a Music Producer based in Koblenz, Germany</h2>
+                <h2>I'm a Music Producer based in Freiburg, Germany</h2>
             </div>
 
             <div ref={container} className = " z-10  w-56 h-auto text-white">

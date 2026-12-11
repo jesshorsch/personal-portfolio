@@ -1,13 +1,26 @@
 import { useState } from "react";
 
+const links = [
+    {id: "about", text: "About"},
+    {id: "recent-projects", text: "Recent Projects"},
+    {id: "collaborations", text: "Collaborations"},
+    {id: "contact", text: "Contact"},
+
+]
 function Navbar() {
     return (
         <nav className = "flex items-center justify-center bg-transparent text-white fixed top-0 left-0 w-full z-50">
             <ul className = "flex w-full justify-between max-w-3xl">
-                <li><a href="#about" className = "hover:text-[#FA8072] transition-colors duration-300">About</a></li>
-                <li><a href="#recent-projects" className = "hover:text-[#FA8072] transition-colors duration-300">Recent Projects</a></li>
-                <li><a href="#collaborations" className = "hover:text-[#FA8072] transition-colors duration-300">Collaborations</a></li>
-                <li><a href="#contact" className = "hover:text-[#FA8072] transition-colors duration-300">Contact</a></li>
+                {links.map((link) => (
+                    <li key={link.id}>
+                        <a
+                        href={`#${link.id}`}
+                        className="  hover:text-[#FA8072] hover:border-[#FA8072] transition-colors duration-300">
+                        {link.text}
+                        </a>
+
+                    </li>
+                ))}
             </ul>
 
             
