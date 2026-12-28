@@ -22,7 +22,7 @@ My dream is to be able to pursue producing music full-time (altough sometimes, i
 
             <Button className = "absolute bottom-10 left-10" size="sm" variant="outline"
             onClick={() => 
-                    document.getElementById("about")?.scrollIntoView({behavior: "smooth"})
+                    document.getElementById("collaborations")?.scrollIntoView({behavior: "smooth"})
                 }>
             Collaborations
             </Button>

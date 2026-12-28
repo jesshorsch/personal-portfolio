@@ -8,6 +8,7 @@ import RecentProjects from './components/RecentProjects.jsx';
 import Collaborations from './components/Collaborations';
 import Contact from './components/Contact'
 
+
 function App() {
   const [count, setCount] = useState(0)
 

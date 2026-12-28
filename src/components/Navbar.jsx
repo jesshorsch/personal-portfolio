@@ -1,4 +1,5 @@
 import { useState } from "react";
+import SocialLinks from './SocialLinks';
 
 const links = [
     {id: "about", text: "About"},
@@ -9,7 +10,9 @@ const links = [
 ]
 function Navbar() {
     return (
-        <nav className = "flex items-center justify-center bg-transparent text-white fixed top-0 left-0 w-full z-50">
+        <>
+        
+        <nav className = "flex items-center justify-center bg-transparent text-white fixed top-0 left-0 w-full z-50 py-4">
             <ul className = "flex w-full justify-between max-w-3xl">
                 {links.map((link) => (
                     <li key={link.id}>
@@ -25,6 +28,8 @@ function Navbar() {
 
             
         </nav>
+        <SocialLinks />
+        </>
     )
 }
 

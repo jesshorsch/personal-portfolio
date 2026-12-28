@@ -9,6 +9,7 @@ import {
 import { Button } from "@/components/ui/button"
 import studioVibes from "../assets/studio-vibes.jpeg"
 import laptopDiva from "../assets/laptop-diva.jpeg"
+import porto from "../assets/porto.jpg"
 
 const bilder = [laptopDiva, studioVibes];
 
@@ -17,11 +18,14 @@ function Collaborations() {
     
 
 return (
-    <section className = "min-h-screen bg-black relative text-white flex flex-col gap-10 mx-10 mt-20">
-        <h1 className = "flex mt-20">Collaborations</h1>
+    <section className = "min-h-screen bg-black relative text-white flex flex-col gap-10 px-10 pt-20">
+
+        <img className = "absolute w-full h-full inset-0 " src={porto} alt="Porto"
+        />
+        <h1 className = "flex mt-20 z-10">Collaborations</h1>
         
 
-        <Carousel opts={{align: "center", loop: true}}className = "w-full px-10  ">
+        <Carousel opts={{align: "center", loop: true}}className = "w-full px-10 z-10 ">
             <CarouselContent>
                 {bilder.map((bild, i) => (
                     <CarouselItem key={i} className = "basis-full md:basis-full">
@@ -42,6 +46,13 @@ return (
         <CarouselPrevious className = "left-2" />
         <CarouselNext className = "right-2" />
         </Carousel>
+
+        <Button className = "absolute bottom-10 left-10 z-20" size="sm" variant="outline"
+            onClick={() => 
+                    document.getElementById("contact")?.scrollIntoView({behavior: "smooth"})
+                }>
+            Contact
+            </Button>
         
     </section>
 )

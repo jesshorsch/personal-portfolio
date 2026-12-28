@@ -65,14 +65,14 @@ function Hero() {
                 
                 <Button size = "sm" variant="outline"
                 onClick={() => 
-                    document.getElementById("collaborations")?.scrollIntoView({behavior: "smooth"})
+                    document.getElementById("recent-projects")?.scrollIntoView({behavior: "smooth"})
                 }
                 >Recent Work</Button>
             </div>
         
         </div>
 
-            <img className = "absolute top-0 -right-42 h-full" src= {profilepicture} alt = "profilepicture" />
+            <img className = "absolute top-0 -right-42 h-full [mask-image:linear-gradient(to_right,transparent,black_40%)]" src= {profilepicture} alt = "profilepicture" />
 
             
             
