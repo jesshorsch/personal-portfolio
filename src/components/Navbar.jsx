@@ -18,7 +18,7 @@ function Navbar() {
                     <li key={link.id}>
                         <a
                         href={`#${link.id}`}
-                        className="  hover:text-[#FA8072] hover:border-[#FA8072] transition-colors duration-300">
+                        className="  hover:text-[#FA8072] hover:border-[#FA8072] transition-colors duration-300 hover:underline decoration-1 underline-offset-8 decoration-transparent  hover:decoration-white transition-colors duration-500">
                         {link.text}
                         </a>
 
